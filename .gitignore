@@ -1,0 +1,14 @@
+# signing material is never committed
+*.jks
+*.keystore
+*.p12
+*.pepk
+# build output
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+app/gen/
+app/out/
+res.zip
